@@ -3,7 +3,7 @@ PATH
   specs:
     nopassword (0.1.5)
       http (~> 5.1)
-      jwt (~> 2.8)
+      jwt (>= 2.8, < 4)
       rails (>= 7.0.1)
       uri-builder (~> 0.1.5)
       zeitwerk (~> 2.0)
